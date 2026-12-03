@@ -35,9 +35,10 @@ while True:
     elif choice == '3':
         check_balance(balance)
     elif choice == '4':
-        print("Exiting the program.")
+        print("thank you for using the banking system.")
         break
     else:
         print("Invalid choice. Please try again.")
 
 print()
+
