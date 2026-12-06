@@ -1,4 +1,4 @@
 kushal= open("kush.txt", "r")
-jy= kushal.readline(11)
+jy= kushal.readline()
 print(jy)
 kushal.close()
