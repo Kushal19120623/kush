@@ -1,14 +1,10 @@
-#match case
-i=int(input("Enter a number: "))
+def kushal(func):
+    def wrapper(a,b):
+        print(f"kushal'{func.__name__}' function is executed")
+        func(a,b)
+    return wrapper
+@kushal
+def addition(a,b):   
+    print(a+b)
 
-match i:
-    case 1:
-        print("One")
-    case 2:
-        print("Two")
-    case 3:
-        print("Three")
-    case _:
-        print("Other")
-
-exit()
+addition(1,2)
