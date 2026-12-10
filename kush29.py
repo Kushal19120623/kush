@@ -18,5 +18,7 @@ cart=[
     {"name":"laptop","price":10000,"quantity":1},
     {"name":"mouse","price":500,"quantity":2},
     {"name":"keyboard","price":1000,"quantity":1},
-    {"name"}
+    {"name":"monitor","price":5000,"quantity":1}
+
 ]
+k=list(map(lambda x: x["name"] + ": " + str(x["price"]), cart))
